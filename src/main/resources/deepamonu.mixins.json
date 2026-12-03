@@ -5,13 +5,17 @@
   "compatibilityLevel": "JAVA_17",
   "client": [
     "BlockEntityRenderDispatcherMixin",
+    "ChatComponentMixin",
+    "clothconfig.ColorDisplayWidgetMixin",
+    "clothconfig.ColorEntryMixin",
     "CrossbowItemMixin",
     "GuiMixin",
     "InGameHudMixin",
     "LevelRendererMixin",
     "LocalPlayerMixin",
-    "TESStateMixin",
-    "UMMAbiltiesHudMixin"
+    "tslatentitystatus.TESStateMixin",
+    "unofficialmonumentamod.UMMAbiltiesHudMixin",
+    "xaero.BlockStateShortShapeCacheMixin"
   ],
   "plugin": "net.deepacat.deepamonu.MixinConfigPlugin",
   "injectors": {
