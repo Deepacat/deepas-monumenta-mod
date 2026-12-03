@@ -3,7 +3,7 @@ plugins {
     id("maven-publish")
 }
 
-version = "1.1.0+mc1.20.4"
+version = "1.2.0+mc1.20.4"
 
 group = "net.deepacat"
 
