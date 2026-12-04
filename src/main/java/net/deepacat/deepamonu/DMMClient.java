@@ -12,6 +12,7 @@ import net.deepacat.deepamonu.features.Commands;
 import net.deepacat.deepamonu.features.Keybinds;
 import net.deepacat.deepamonu.features.ShieldBlockHelper;
 import net.deepacat.deepamonu.features.commands.debug.DpsTestTracker;
+import net.deepacat.deepamonu.features.commands.debug.DumpCodexGui;
 import net.deepacat.deepamonu.hud.CrosshairHud;
 import net.deepacat.deepamonu.hud.elements.GuardSituText;
 import net.deepacat.deepamonu.hud.elements.ShieldBreakText;
@@ -81,6 +82,7 @@ public class DMMClient implements ClientModInitializer {
         Keybinds.init();
         CrosshairHud.init();
         Commands.init();
+        DumpCodexGui.init();
 
         // UMM hud system elements
         Hud.INSTANCE.addElement(GuardSituText.INSTANCE);

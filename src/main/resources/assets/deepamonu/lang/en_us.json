@@ -222,6 +222,12 @@
   "text.autoconfig.deepamonu.option.appearance.errorColor": "Error color",
   "text.autoconfig.deepamonu.option.appearance.errorColor.@Tooltip": "Color used for error messages in chat",
 
+  "text.deepamonu.debug.codexDumpButton": "Dump Codex",
+  "text.deepamonu.debug.codexDumpButton.tooltip": "Dump the open Runestone Codex page and tooltips to a file",
+  "text.deepamonu.command.debugDumpCodex": "Dumped %s Codex GUI entries to %s",
+  "text.deepamonu.command.debugDumpCodexNoScreen": "No Runestone Codex screen is open",
+  "text.deepamonu.command.debugDumpCodexFailed": "Failed to write Codex GUI dump (see log)",
+
   "key.deepamonu.debugDumpItems": "Dump container item lore to log (Debug)",
   "key.deepamonu.debugDumpAbilities": "Dump ability information to log (Debug)",
   "key.deepamonu.debugDumpChat": "Dump last chat message data to log (Debug)",
